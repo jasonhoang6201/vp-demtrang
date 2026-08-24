@@ -1,0 +1,70 @@
+# ─────────────────────────────────────────────────────────────
+#  .gitignore — dự án DAISY 3 "Đêm trắng"
+#  Nguyên tắc: chỉ commit CODE + TEXT + METADATA.
+#  Audio, dữ liệu nguồn và sản phẩm dựng lại được thì KHÔNG commit.
+# ─────────────────────────────────────────────────────────────
+
+# ── 1. macOS / editor rác ────────────────────────────────────
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# ── 2. Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# ── 3. Bí mật / khoá API (KHÔNG BAO GIỜ commit) ──────────────
+.env
+.env.*
+!.env.example
+kaggle.json
+.kaggle/
+*.pem
+*.key
+credentials*.json
+secrets*.json
+
+# ── 4. Dữ liệu nguồn nặng (tải lại từ nguồn gốc) ─────────────
+# epub + mp3 gốc 2h18' tải từ thuviensach.vn / vnthuquan.net
+dem-trang/
+DemTrang/raw/
+
+# Kho tài liệu tham khảo giữa kỳ (~6.7 GB — dùng cục bộ thôi)
+sample/
+
+# ── 5. Audio & media (nặng, sinh ra từ script 03 / 00) ───────
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.flac
+*.epub
+
+# ── 6. Sản phẩm build (dựng lại được bằng script 05) ─────────
+DemTrang/build/
+DemTrang/audio/
+DemTrang/align/preview/
+*.zip
+
+# kaggle_upload/ chỉ là hardlink mp3 để đẩy lên Kaggle
+DemTrang/kaggle_upload/*
+!DemTrang/kaggle_upload/dataset-metadata.json
+
+# ── 7. GIỮ LẠI: text + kết quả căn chỉnh (nhẹ, quý) ──────────
+# doc/Chuong*.txt, doc/chapters.json, metadata.json,
+# align/*.json (boundaries, chuong*_aligned*.json), align/silence.txt
+# scripts/*.py, *.ipynb, README.md  → đều được commit bình thường

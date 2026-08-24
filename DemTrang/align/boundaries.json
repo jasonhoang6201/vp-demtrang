@@ -1,0 +1,14 @@
+{
+  "thoi_luong_giay": 8318.28,
+  "moc_giay": [
+    1873.5,
+    5565.0,
+    6560.6,
+    7960.7
+  ],
+  "nguon_moc": "ffmpeg silencedetect (noise=-35dB, d=1.2s) + đối chiếu tỉ lệ số từ từng chương",
+  "do_tin_cay": "TẠM — cần xác nhận bằng transcript ASR ở bước 2 hoặc nghe align/preview/*.mp3",
+  "ghi_chu": "Cả 4 mốc đều nằm trong top-7 khoảng lặng dài nhất của toàn tệp.",
+  "intro_ket_thuc_giay": 148.95,
+  "nguon_moc_intro": "Người nghe xác nhận lời giới thiệu hết ở ~2:30 (150s) của file gốc. Cắt tại 148,95s = giữa khoảng lặng 147,98-149,93s, ngay TRƯỚC câu xướng tên chương dài 1,31s (149,93-151,24s), để câu xướng tên nằm cùng chương 1 — nhất quán với chương 2-5 vốn cũng được cắt tại điểm bắt đầu khoảng lặng. Văn xuôi bắt đầu từ 153,03s."
+}

@@ -1,0 +1,68 @@
+{
+  "dc": {
+    "Title": "Đêm trắng",
+    "Creator": "Fyodor Mikhailovich Dostoevsky",
+    "Contributor": "Đoàn Tử Huyến (người dịch)",
+    "Language": "vi-VN",
+    "Publisher": "NXB Lao Động",
+    "Subject": "Văn học & Tiểu thuyết — Truyện ngắn, Tiểu thuyết Nga",
+    "Format": "ANSI/NISO Z39.86-2005",
+    "Date": "2003-12-27",
+    "Identifier": "urn:daisy:demtrang-vnthuquan-9337",
+    "Source": "https://dilib.vn/dem-trang-9337.html (bản ebook vnthuquan.net, tạo bởi Nguyễn Kim Vỹ, 27/12/2003)",
+    "Description": "Tiểu thuyết ngắn của Dostoevsky, nguyên tác 'Белые ночи' (1848). Truyện kể mối tình chớm nở giữa một chàng trai mộng mơ 26 tuổi và cô gái Nastenka trong bốn đêm trắng bên bờ sông Neva ở Saint Petersburg, khép lại bằng một buổi sáng chia ly."
+  },
+  "tac_pham_goc": {
+    "nhan_de_nga": "Белые ночи",
+    "nhan_de_anh": "White Nights",
+    "nam_xuat_ban": 1848,
+    "the_loai": "Tiểu thuyết ngắn (novella)"
+  },
+  "nguon_text": {
+    "file": "9337-dem-trang-thuviensach.vn.epub",
+    "nguon_goc": "vnthuquan.net",
+    "tao_ebook": "Nguyễn Kim Vỹ",
+    "ngay_dua_len": "2003-12-27",
+    "phat_hanh_lai": "thuviensach.vn / dilib.vn — mã tài liệu 9337",
+    "url": "https://dilib.vn/dem-trang-9337.html",
+    "nguoi_dich": "Đoàn Tử Huyến",
+    "ghi_chu_dich": "Bản ebook vnthuquan.net không in tên người dịch trong tệp. Dịch giả được xác định là Đoàn Tử Huyến. Bản dịch này cũng được Đông Tây – NXB Hà Nội phát hành dưới dạng sách in.",
+    "so_tu_sau_lam_sach": 24075
+  },
+  "nguon_audio": {
+    "file": "9337-dem-trang-thuviensach.vn.mp3",
+    "giong_doc": "Hoàng Quân",
+    "nguon": "thuviensach.vn / dilib.vn — mã tài liệu 9337",
+    "url": "https://dilib.vn/dem-trang-9337.html",
+    "thoi_luong_thuc": "02:18:38",
+    "thoi_luong_web": "02:20:42",
+    "dinh_dang": "MP3, 128 kbps, 1 tệp liền cho toàn sách"
+  },
+  "chuong": [
+    {
+      "so": 1,
+      "tieu_de": "ĐÊM THỨ NHẤT"
+    },
+    {
+      "so": 2,
+      "tieu_de": "ĐÊM THỨ HAI"
+    },
+    {
+      "so": 3,
+      "tieu_de": "ĐÊM THỨ BA"
+    },
+    {
+      "so": 4,
+      "tieu_de": "ĐÊM THỨ TƯ"
+    },
+    {
+      "so": 5,
+      "tieu_de": "BUỔI SÁNG"
+    }
+  ],
+  "ban_quyen": {
+    "tac_pham_goc": "Thuộc phạm vi công cộng (public domain) — Dostoevsky mất năm 1881, nguyên tác 1848.",
+    "ban_dich": "Bản dịch của Đoàn Tử Huyến (1952–2020). Bản quyền bản dịch thuộc dịch giả/đơn vị phát hành; bộ dữ liệu này chỉ dùng phi thương mại cho mục đích học tập và hỗ trợ người khiếm thị.",
+    "muc_dich": "Xây dựng bộ dữ liệu DAISY 3 phi thương mại phục vụ người khiếm thị (bài tập môn học)."
+  }
+}

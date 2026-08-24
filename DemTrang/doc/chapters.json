@@ -1,0 +1,42 @@
+[
+  {
+    "chuong": 1,
+    "tieu_de": "ĐÊM THỨ NHẤT",
+    "so_doan": 69,
+    "so_tu": 5391,
+    "file": "Chuong1.txt",
+    "ghi_chu": null
+  },
+  {
+    "chuong": 2,
+    "tieu_de": "ĐÊM THỨ HAI",
+    "so_doan": 166,
+    "so_tu": 10480,
+    "file": "Chuong2.txt",
+    "ghi_chu": null
+  },
+  {
+    "chuong": 3,
+    "tieu_de": "ĐÊM THỨ BA",
+    "so_doan": 61,
+    "so_tu": 2851,
+    "file": "Chuong3.txt",
+    "ghi_chu": null
+  },
+  {
+    "chuong": 4,
+    "tieu_de": "ĐÊM THỨ TƯ",
+    "so_doan": 97,
+    "so_tu": 4193,
+    "file": "Chuong4.txt",
+    "ghi_chu": null
+  },
+  {
+    "chuong": 5,
+    "tieu_de": "BUỔI SÁNG",
+    "so_doan": 21,
+    "so_tu": 1160,
+    "file": "Chuong5.txt",
+    "ghi_chu": "nguồn lặp 2 bản, đã hợp nhất"
+  }
+]
